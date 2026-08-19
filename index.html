@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Булатов Илья | Frontend / Fullstack Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;400;500;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+  <script type="module" src="./index-Dx2IL3dm.js"></script>
+  <link rel="stylesheet" href="./index-DRCoV6AJ.css">
+</head>
+<body>
+  <canvas id="matrix-rain"></canvas>
+
+  <div class="scanlines"></div>
+
+  <nav class="terminal-nav">
+    <div class="nav-left">
+      <span class="nav-logo">&gt;_<span class="blink">_</span></span>
+      <span class="nav-title">portfolio.exe</span>
+    </div>
+    <button class="nav-toggle" aria-label="Меню" aria-expanded="false" aria-controls="nav-links">☰</button>
+    <div class="nav-links" id="nav-links">
+      <a href="#home" class="nav-link active" data-section="home">~/home</a>
+      <a href="#about" class="nav-link" data-section="about">~/about</a>
+      <a href="#skills" class="nav-link" data-section="skills">~/skills</a>
+      <a href="#interests" class="nav-link" data-section="interests">~/interests</a>
+      <a href="#projects" class="nav-link" data-section="projects">~/projects</a>
+      <a href="#contact" class="nav-link" data-section="contact">~/contact</a>
+    </div>
+  </nav>
+
+  <main class="terminal-main">
+
+    <!-- HERO -->
+    <section id="home" class="terminal-section active">
+      <div class="terminal-window">
+        <div class="terminal-header">
+          <div class="terminal-dots">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+          </div>
+          <span class="terminal-title">zsh — matrix@portfolio ~ 128x48</span>
+        </div>
+        <div class="terminal-body">
+          <div class="terminal-line">
+            <span class="prompt">matrix@portfolio</span><span class="colon">:</span><span class="path">~</span><span class="dollar">$</span>
+            <span class="typing-text" data-text="whoami"></span>
+          </div>
+          <div class="hero-content" id="hero-output">
+            <pre class="ascii-art">
+ ███╗   ███╗ █████╗ ████████╗██████╗ ██╗██╗  ██╗
+ ████╗ ████║██╔══██╗╚══██╔══╝██╔══██╗██║╚██╗██╔╝
+ ██╔████╔██║███████║   ██║   ██████╔╝██║ ╚███╔╝
+ ██║╚██╔╝██║██╔══██║   ██║   ██╔══██╗██║ ██╔██╗
+ ██║ ╚═╝ ██║██║  ██║   ██║   ██║  ██║██║██╔╝ ██╗
+ ╚═╝     ╚═╝╚═╝  ╚═╝   ╚═╝   ╚═╝  ╚═╝╚═╝╚═╝  ╚═╝</pre>
+            <div class="hero-info">
+              <p class="glitch-text" data-text="Булатов Илья">Булатов Илья</p>
+              <p class="hero-subtitle">Frontend / Fullstack разработчик — 5+ лет опыта</p>
+              <div class="terminal-line hero-status">
+                <span class="prompt">matrix@portfolio</span><span class="colon">:</span><span class="path">~</span><span class="dollar">$</span>
+                <span class="typing-text" data-text="echo $STATUS" data-delay="80"></span>
+              </div>
+              <p class="status-output">&gt; Доступен для новых проектов <span class="blink">█</span></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="terminal-section">
+      <div class="terminal-window">
+        <div class="terminal-header">
+          <div class="terminal-dots">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+          </div>
+          <span class="terminal-title">cat about.md</span>
+        </div>
+        <div class="terminal-body">
+          <div class="terminal-line">
+            <span class="prompt">matrix@portfolio</span><span class="colon">:</span><span class="path">~/about</span><span class="dollar">$</span>
+            <span class="cmd">cat about.md</span>
+          </div>
+          <div class="markdown-output">
+            <pre class="md-header"># [ О СЕБЕ ]</pre>
+            <div class="md-content fade-in">
+              <p class="md-line">&gt; <span class="md-key">Имя:</span> Булатов Илья Александрович</p>
+              <p class="md-line">&gt; <span class="md-key">Роль:</span> Frontend / Fullstack разработчик</p>
+              <p class="md-line">&gt; <span class="md-key">Локация:</span> Санкт-Петербург, Россия</p>
+              <p class="md-line">&gt; <span class="md-key">Опыт:</span> <span id="exp-value"> </span></p>
+              <p class="md-line">&gt; <span class="md-key">Возраст:</span> <span id="age-value"></span> (02.12.1991)</p>
+              <br>
+              <p class="md-line">&gt; <span class="md-key">Тип занятости:</span> полная занятость</p>
+              <p class="md-line">&gt; <span class="md-key">Формат:</span> удалённо / гибрид</p>
+              <p class="md-line">&gt; <span class="md-key">Готов:</span> к командировкам</p>
+              <br>
+              <p class="md-line">&gt; <span class="md-key">Опыт работы:</span></p>
+              <p class="md-line text-dim">&gt;   Дек 2025 — н.в. | Редсофт (Москва)</p>
+              <p class="md-line text-dim">&gt;     React, Node, TypeScript, SPA/SSR/RSC, REST API</p>
+              <p class="md-line text-dim">&gt;     Генератор приложений на React, сервисы для гос-ва</p>
+              <br>
+              <p class="md-line text-dim">&gt;   Авг 2024 — Окт 2025 | Инфоцех (СПб) | 1 год 3 мес</p>
+              <p class="md-line text-dim">&gt;     Vue.js, Ext JS, Pinia, микрофронтенды, Electron</p>
+              <p class="md-line text-dim">&gt;     Моделлер онтологий, диаграммы UML/ArchiMate</p>
+              <br>
+              <p class="md-line text-dim">&gt;   Июн 2021 — Авг 2024 | NETRIKA (СПб) | 3 года 3 мес</p>
+              <p class="md-line text-dim">&gt;     React, Next.js, BI-системы, электронные дневники</p>
+              <p class="md-line text-dim">&gt;     Тестирование ЕГЭ, печать аттестатов, SSR</p>
+              <br>
+              <p class="md-line">&gt; <span class="md-key">Образование:</span></p>
+              <p class="md-line text-dim">&gt;   Высшее — Институт международных экономических связей</p>
+              <p class="md-line text-dim">&gt;   Бизнес-информатика и цифровая экономика</p>
+              <p class="md-line text-dim">&gt;   Военно-морская академия — Инженер, высшее техническое</p>
+              <br>
+              <p class="md-line text-yellow">&gt; // готов подтвердить опыт выпиской из трудовой книжки</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="terminal-section">
+      <div class="terminal-window">
+        <div class="terminal-header">
+          <div class="terminal-dots">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+          </div>
+          <span class="terminal-title">ls -la /skills/</span>
+        </div>
+        <div class="terminal-body">
+          <div class="terminal-line">
+            <span class="prompt">matrix@portfolio</span><span class="colon">:</span><span class="path">~/skills</span><span class="dollar">$</span>
+            <span class="cmd">ls -la --color=auto /skills/</span>
+          </div>
+          <div class="skills-grid fade-in">
+            <div class="skill-category">
+              <h3 class="category-title"><span class="text-green">[</span> Core <span class="text-green">]</span></h3>
+              <div class="skill-bar" data-level="95">
+                <span class="skill-name">JavaScript / TS</span>
+                <div class="bar-track"><div class="bar-fill"></div></div>
+                <span class="skill-percent">95%</span>
+              </div>
+              <div class="skill-bar" data-level="95">
+                <span class="skill-name">React / Next.js</span>
+                <div class="bar-track"><div class="bar-fill"></div></div>
+                <span class="skill-percent">95%</span>
+              </div>
+              <div class="skill-bar" data-level="88">
+                <span class="skill-name">Vue.js</span>
+                <div class="bar-track"><div class="bar-fill"></div></div>
+                <span class="skill-percent">88%</span>
+              </div>
+              <div class="skill-bar" data-level="85">
+                <span class="skill-name">Node.js</span>
+                <div class="bar-track"><div class="bar-fill"></div></div>
+                <span class="skill-percent">85%</span>
+              </div>
+            </div>
+            <div class="skill-category">
+              <h3 class="category-title"><span class="text-green">[</span> Frameworks <span class="text-green">]</span></h3>
+              <div class="skill-bar" data-level="90">
+                <span class="skill-name">Redux Toolkit</span>
+                <div class="bar-track"><div class="bar-fill"></div></div>
+                <span class="skill-percent">90%</span>
+              </div>
+              <div class="skill-bar" data-level="88">
+                <span class="skill-name">TypeScript</span>
+                <div class="bar-track"><div class="bar-fill"></div></div>
+                <span class="skill-percent">88%</span>
+              </div>
+              <div class="skill-bar" data-level="85">
+                <span class="skill-name">REST API</span>
+                <div class="bar-track"><div class="bar-fill"></div></div>
+                <span class="skill-percent">85%</span>
+              </div>
+              <div class="skill-bar" data-level="82">
+                <span class="skill-name">Pinia / Vuex</span>
+                <div class="bar-track"><div class="bar-fill"></div></div>
+                <span class="skill-percent">82%</span>
+              </div>
+            </div>
+            <div class="skill-category">
+              <h3 class="category-title"><span class="text-green">[</span> Tools <span class="text-green">]</span></h3>
+              <div class="skill-bar" data-level="92">
+                <span class="skill-name">Git / CI/CD</span>
+                <div class="bar-track"><div class="bar-fill"></div></div>
+                <span class="skill-percent">92%</span>
+              </div>
+              <div class="skill-bar" data-level="88">
+                <span class="skill-name">Vite / Webpack</span>
+                <div class="bar-track"><div class="bar-fill"></div></div>
+                <span class="skill-percent">88%</span>
+              </div>
+              <div class="skill-bar" data-level="85">
+                <span class="skill-name">Vitest / Cypress</span>
+                <div class="bar-track"><div class="bar-fill"></div></div>
+                <span class="skill-percent">85%</span>
+              </div>
+              <div class="skill-bar" data-level="80">
+                <span class="skill-name">Docker / Storybook</span>
+                <div class="bar-track"><div class="bar-fill"></div></div>
+                <span class="skill-percent">80%</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERESTS -->
+    <section id="interests" class="terminal-section">
+      <div class="terminal-window">
+        <div class="terminal-header">
+          <div class="terminal-dots">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+          </div>
+          <span class="terminal-title">cat interests.config</span>
+        </div>
+        <div class="terminal-body">
+          <div class="terminal-line">
+            <span class="prompt">matrix@portfolio</span><span class="colon">:</span><span class="path">~/interests</span><span class="dollar">$</span>
+            <span class="cmd">cat interests.config</span>
+          </div>
+          <div class="interests-grid fade-in">
+            <div class="project-card">
+              <div class="project-header">
+                <span class="text-green">*</span>
+                <span class="commit-hash">01</span>
+                <span class="project-name">Архитектура ПО</span>
+              </div>
+              <div class="project-body">
+                <p class="project-desc">&gt; Проектирование систем, паттерны, эволюция архитектуры.</p>
+              </div>
+            </div>
+
+            <div class="project-card">
+              <div class="project-header">
+                <span class="text-green">*</span>
+                <span class="commit-hash">02</span>
+                <span class="project-name">Алгоритмы</span>
+              </div>
+              <div class="project-body">
+                <p class="project-desc">&gt; Структуры данных, олимпиадные задачи, оптимизация.</p>
+              </div>
+            </div>
+
+            <div class="project-card">
+              <div class="project-header">
+                <span class="text-green">*</span>
+                <span class="commit-hash">03</span>
+                <span class="project-name">Сабсерфинг</span>
+              </div>
+              <div class="project-body">
+                <p class="project-desc">&gt; Волны, доска, сток — спортивный драйв.</p>
+              </div>
+            </div>
+
+            <div class="project-card">
+              <div class="project-header">
+                <span class="text-green">*</span>
+                <span class="commit-hash">04</span>
+                <span class="project-name">Качалка</span>
+              </div>
+              <div class="project-body">
+                <p class="project-desc">&gt; Силовые тренировки, режим, прогресс.</p>
+              </div>
+            </div>
+
+            <div class="project-card">
+              <div class="project-header">
+                <span class="text-green">*</span>
+                <span class="commit-hash">05</span>
+                <span class="project-name">Музеи Питера, искусство, дизайн</span>
+              </div>
+              <div class="project-body">
+                <p class="project-desc">&gt; Эрмитаж, Русский музей, выставки и визуальная культура.</p>
+              </div>
+            </div>
+
+            <div class="project-card">
+              <div class="project-header">
+                <span class="text-green">*</span>
+                <span class="commit-hash">06</span>
+                <span class="project-name">Настольные игры</span>
+              </div>
+              <div class="project-body">
+                <p class="project-desc">&gt; Ужас Аркхема: Карточная игра — кампании и дек-билдинг.</p>
+              </div>
+            </div>
+
+            <div class="project-card">
+              <div class="project-header">
+                <span class="text-green">*</span>
+                <span class="commit-hash">07</span>
+                <span class="project-name">Чтение</span>
+              </div>
+              <div class="project-body">
+                <p class="project-desc">&gt; Киберпанк, нон-фикшн, классика жанра.</p>
+              </div>
+            </div>
+
+            <div class="project-card">
+              <div class="project-header">
+                <span class="text-green">*</span>
+                <span class="commit-hash">08</span>
+                <span class="project-name">Нетворкинг</span>
+              </div>
+              <div class="project-body">
+                <p class="project-desc">&gt; Конференции, митапы, живые обсуждения.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="terminal-section">
+      <div class="terminal-window">
+        <div class="terminal-header">
+          <div class="terminal-dots">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+          </div>
+          <span class="terminal-title">git log --oneline</span>
+        </div>
+        <div class="terminal-body">
+          <div class="terminal-line">
+            <span class="prompt">matrix@portfolio</span><span class="colon">:</span><span class="path">~/projects</span><span class="dollar">$</span>
+            <span class="cmd">git log --oneline --graph --all</span>
+          </div>
+          <div class="projects-list fade-in">
+            <div class="project-card" data-tags="react,node,typescript">
+              <div class="project-header">
+                <span class="text-green">*</span>
+                <span class="commit-hash">2025-present</span>
+                <span class="project-name">Редсофт — Генератор приложений</span>
+                <span class="text-dim">— React + Node</span>
+              </div>
+              <div class="project-body">
+                <p class="project-desc">&gt; Генератор приложений на React на основании метаданных.</p>
+                <p class="project-desc">&gt; Сервисы для государства. SPA, SSR, RSC, TypeScript.</p>
+                <div class="project-tags">
+                  <span class="tag">React</span>
+                  <span class="tag">Node.js</span>
+                  <span class="tag">TypeScript</span>
+                  <span class="tag">REST API</span>
+                  <span class="tag">Docker</span>
+                </div>
+                <div class="project-links">
+                  <a href="https://redsoft.ru" target="_blank" class="project-link"><span class="text-green">$</span> redsoft.ru</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-card" data-tags="vue,extjs,electron">
+              <div class="project-header">
+                <span class="text-green">*</span>
+                <span class="commit-hash">2024-2025</span>
+                <span class="project-name">Инфоцех — Моделлер</span>
+                <span class="text-dim">— электронные системы для бизнеса</span>
+              </div>
+              <div class="project-body">
+                <p class="project-desc">&gt; Онтологии бизнеса, маппинг данных, диаграммы UML/ArchiMate.</p>
+                <p class="project-desc">&gt; Проектирование сетей, DLP-формат, микрофронтенды, Electron.</p>
+                <div class="project-tags">
+                  <span class="tag">Vue.js</span>
+                  <span class="tag">Ext JS</span>
+                  <span class="tag">Pinia</span>
+                  <span class="tag">Electron</span>
+                  <span class="tag">Cypress</span>
+                </div>
+                  <div class="project-links">
+                      <a href="https://xn--e1afpe3aif.xn--p1ai/" target="_blank" class="project-link"><span class="text-green">$</span> инфоцех.рф</a>
+                  </div>
+              </div>
+            </div>
+
+            <div class="project-card" data-tags="react,nextjs,bi">
+              <div class="project-header">
+                <span class="text-green">*</span>
+                <span class="commit-hash">2021-2024</span>
+                <span class="project-name">NETRIKA — Школьные системы</span>
+                <span class="text-dim">— BI-аналитика, дневники, тестирование</span>
+              </div>
+              <div class="project-body">
+                <p class="project-desc">&gt; BI-система аналитики, электронные дневники, тесты ЕГЭ.</p>
+                <p class="project-desc">&gt; SSR на Next.js, PWA, React Native, отказоустойчивость.</p>
+                <div class="project-tags">
+                  <span class="tag">React</span>
+                  <span class="tag">Next.js</span>
+                  <span class="tag">React Native</span>
+                  <span class="tag">SSR</span>
+                </div>
+                  <div class="project-links">
+                      <a href="https://n3.tech/" target="_blank" class="project-link"><span class="text-green">$</span> n3.tech</a>
+                  </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="terminal-section">
+      <div class="terminal-window">
+        <div class="terminal-header">
+          <div class="terminal-dots">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+          </div>
+          <span class="terminal-title">ssh connect@me</span>
+        </div>
+        <div class="terminal-body">
+          <div class="terminal-line">
+            <span class="prompt">matrix@portfolio</span><span class="colon">:</span><span class="path">~/contact</span><span class="dollar">$</span>
+            <span class="cmd">./establish-connection.sh</span>
+          </div>
+          <div class="contact-content fade-in">
+            <p class="text-dim">&gt; Инициализация защищённого соединения...</p>
+            <p class="text-dim">&gt; [OK] Канал связи установлен.</p>
+            <br>
+            <p class="contact-title text-green">// Выберите канал связи:</p>
+            <br>
+            <div class="contact-grid">
+              <a href="tel:+79319872006" class="contact-card">
+                <span class="contact-icon">☎</span>
+                <span class="contact-label">Телефон</span>
+                <span class="contact-value">+7 (931) 987-20-06</span>
+              </a>
+              <a href="mailto:allgloryforrobots@gmail.com" class="contact-card">
+                <span class="contact-icon">✉</span>
+                <span class="contact-label">Email</span>
+                <span class="contact-value">allgloryforrobots@gmail.com</span>
+              </a>
+              <a href="https://set.ki/NcWGife" target="_blank" class="contact-card">
+                <span class="contact-icon">✈</span>
+                <span class="contact-label">Сетка</span>
+                <span class="contact-value">https://set.ki/NcWGife</span>
+              </a>
+            </div>
+            <br>
+            <p class="text-yellow">&gt; _"</p>
+            <p class="text-yellow">&gt; _Последнее сообщение Нео:"</p>
+            <p class="text-yellow">&gt; _Я покажу им мир... без границ и правил."</p>
+            <p class="text-yellow">&gt; _"</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="terminal-footer">
+    <span class="text-dim">Булатов Илья</span>
+    <span class="text-dim">|</span>
+    <span class="text-dim">v1.0.0</span>
+    <span class="text-dim">|</span>
+    <span class="text-dim">&copy; 2026 All rights reserved</span>
+    <span class="text-dim">|</span>
+    <span class="text-yellow">"There is no spoon"</span>
+  </footer>
+
+</body>
+</html>
